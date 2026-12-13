@@ -22,7 +22,7 @@
     <rect width="880" height="300" fill="url(#g2)"/>
     <rect x="12" y="12" width="856" height="276" rx="8" fill="none" stroke="#ffffff" stroke-opacity=".28"/>
 
-    <text x="36" y="44" class="mono" font-size="11" fill="#9fc0f5" letter-spacing="1.4">06 · MCP SUNUCULARI · PYTHON + JS</text>
+    <text x="36" y="44" class="mono" font-size="11" fill="#9fc0f5" letter-spacing="1.4">07 · MCP SUNUCULARI · PYTHON + JS</text>
     <text x="36" y="94" class="serif" font-size="30" font-weight="700" fill="#f4f8ff" letter-spacing="-.5">MCP <tspan font-size="42" font-style="italic" font-weight="400" fill="#ffd166">sunucuları</tspan></text>
     <line x1="36" y1="112" x2="196" y2="112" stroke="#7ea2e0" stroke-width="1.4"/>
     <circle cx="204" cy="112" r="2.4" fill="#ffd166"/>

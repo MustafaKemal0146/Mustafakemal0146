@@ -21,7 +21,7 @@
     <circle cx="120" cy="20" r="180" fill="#f0dfb8" opacity=".55"/>
     <circle cx="820" cy="300" r="170" fill="#e6d2a6" opacity=".5"/>
 
-    <text x="36" y="44" class="mono" font-size="11" fill="#8c6d33" letter-spacing="1.4">03 · YEREL VERİ ANALİZİ · GO + REACT</text>
+    <text x="36" y="44" class="mono" font-size="11" fill="#8c6d33" letter-spacing="1.4">04 · YEREL VERİ ANALİZİ · GO + REACT</text>
     <text x="34" y="96" class="serif" font-size="48" font-style="italic" fill="#223a5e" letter-spacing="-.5">joe</text>
     <line x1="36" y1="112" x2="196" y2="112" stroke="#c9ad72" stroke-width="1.4"/>
     <circle cx="204" cy="112" r="2.4" fill="#223a5e"/>

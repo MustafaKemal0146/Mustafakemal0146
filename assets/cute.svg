@@ -21,7 +21,7 @@
     <circle cx="120" cy="20" r="180" fill="#f8e9b6" opacity=".6"/>
     <circle cx="820" cy="300" r="170" fill="#f1da93" opacity=".5"/>
 
-    <text x="36" y="44" class="mono" font-size="11" fill="#9a7420" letter-spacing="1.4">05 · ÇOK AJANLI SİSTEM · TYPESCRIPT</text>
+    <text x="36" y="44" class="mono" font-size="11" fill="#9a7420" letter-spacing="1.4">06 · ÇOK AJANLI SİSTEM · TYPESCRIPT</text>
     <text x="36" y="94" class="serif" font-size="38" font-weight="700" fill="#2a1f08" letter-spacing="-.5">CUTE</text><text x="172" y="94" class="serif" font-size="12.5" font-style="italic" fill="#7a4f00">Council-based Unified Thinking Engine</text>
     <line x1="36" y1="112" x2="196" y2="112" stroke="#d1b05a" stroke-width="1.4"/>
     <circle cx="204" cy="112" r="2.4" fill="#7a4f00"/>

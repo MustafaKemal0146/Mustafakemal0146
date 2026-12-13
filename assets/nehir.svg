@@ -24,7 +24,7 @@
     <circle cx="120" cy="20" r="180" fill="#dcebe8" opacity=".5"/>
     <circle cx="820" cy="300" r="170" fill="#d5e7e4" opacity=".5"/>
 
-    <text x="36" y="44" class="mono" font-size="11" fill="#4c8587" letter-spacing="1.4">02 · İNDİRME YÖNETİCİSİ · RUST + TAURI 2</text>
+    <text x="36" y="44" class="mono" font-size="11" fill="#4c8587" letter-spacing="1.4">03 · İNDİRME YÖNETİCİSİ · RUST + TAURI 2</text>
     <text x="34" y="96" class="serif" font-size="48" font-style="italic" fill="#0f6672" letter-spacing="-.5">nehir</text>
     <line x1="36" y1="112" x2="196" y2="112" stroke="#8fbdbb" stroke-width="1.4"/>
     <circle cx="204" cy="112" r="2.4" fill="#0f6672"/>

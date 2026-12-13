@@ -21,7 +21,7 @@
     <circle cx="120" cy="20" r="180" fill="#e9e0f5" opacity=".6"/>
     <circle cx="820" cy="300" r="170" fill="#ddd2ee" opacity=".55"/>
 
-    <text x="36" y="44" class="mono" font-size="11" fill="#7d63a8" letter-spacing="1.4">04 · YAZIŞMA ASİSTANI · GO + CHROME UZANTISI</text>
+    <text x="36" y="44" class="mono" font-size="11" fill="#7d63a8" letter-spacing="1.4">05 · YAZIŞMA ASİSTANI · GO + CHROME UZANTISI</text>
     <rect x="34" y="78" width="150" height="16" rx="3" fill="#f2c230" opacity=".55"/><text x="34" y="96" class="serif" font-size="46" font-style="italic" fill="#5a3791" letter-spacing="-.5">Barney</text>
     <line x1="36" y1="112" x2="196" y2="112" stroke="#bda9dc" stroke-width="1.4"/>
     <circle cx="204" cy="112" r="2.4" fill="#5a3791"/>

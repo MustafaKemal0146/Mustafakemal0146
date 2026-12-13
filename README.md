@@ -10,6 +10,8 @@
 
 #### Son projeler
 
+<a href="https://github.com/MustafaKemal0146/emanet"><img src="assets/emanet.svg" width="100%" alt="Emanet: taşınabilir, çevrimdışı, şifreli USB kasası; şifren olmadan hiçbir şey açılmaz"></a>
+
 <a href="https://github.com/MustafaKemal0146/eda-hukuk-public"><img src="assets/eda-hukuk.svg" width="100%" alt="E.D.A. Hukuk: kaynaklı hukuki araştırma ve dilekçe taslağı"></a>
 
 <a href="https://github.com/MustafaKemal0146/nehir"><img src="assets/nehir.svg" width="100%" alt="nehir: dosyayı paralel parçalara bölüp aynı anda indiren indirme yöneticisi"></a>

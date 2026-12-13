@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="300" viewBox="0 0 880 300" role="img" aria-label="Emanet: taşınabilir, çevrimdışı, şifreli USB kasası; şifren olmadan hiçbir şey açılmaz">
+  <style>
+    .sans { font-family: -apple-system, 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'DejaVu Sans Mono', Menlo, Consolas, monospace; }
+    .serif { font-family: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, 'DejaVu Serif', 'Times New Roman', serif; }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+    .tag { fill: #161d25; stroke: #2c3a46; }
+    .hucre { animation: hucre 3.2s ease-in-out infinite; }
+    @keyframes hucre { 0%, 100% { opacity: .12; } 50% { opacity: 1; } }
+    .akis { animation: akis 2s linear infinite; }
+    @keyframes akis { to { stroke-dashoffset: -24; } }
+  </style>
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11161d"/><stop offset="1" stop-color="#0b0f14"/></linearGradient>
+    <clipPath id="card"><rect width="880" height="300" rx="16"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="880" height="300" fill="url(#paper)"/>
+    <circle cx="120" cy="20" r="200" fill="#20c497" opacity=".05"/><circle cx="820" cy="300" r="190" fill="#20c497" opacity=".06"/>
+    <g fill="none" stroke="#1a2a26" stroke-width="1.2"><path d="M-20 250 C 120 210, 220 290, 380 250 S 640 220, 900 262"/></g>
+    <text x="36" y="44" class="mono" font-size="11" fill="#5fb89a" letter-spacing="1.4">01 · ŞİFRELİ USB KASASI · RUST + TAURI 2</text>
+    <text x="34" y="96" class="serif" font-size="48" font-style="italic" fill="#20c497" letter-spacing="-.5">Emanet</text>
+    <line x1="36" y1="112" x2="196" y2="112" stroke="#2a6b58" stroke-width="1.4"/>
+    <circle cx="204" cy="112" r="2.4" fill="#20c497"/>
+    <text x="36" y="140" class="sans" font-size="13.5" fill="#d4dde3">Taşınabilir, çevrimdışı, şifreli USB kasası</text>
+    <text class="sans" font-size="12.5" fill="#9aa7b1">
+      <tspan x="36" y="166">USB'ye tak, şifreni gir, dosyaların açılsın. Kaybolsa da</tspan>
+      <tspan x="36" y="184">çalınsa da şifren olmadan kimse içini göremez.</tspan>
+    </text>
+    <text x="36" y="210" class="serif" font-size="13" font-style="italic" fill="#20c497">“USB'ni kaybetsen bile verin emanette kalır.”</text>
+    <g class="mono" font-size="10" fill="#a9c7bc"><rect class="tag" x="36" y="226" width="46" height="22" rx="4"/><text x="59.0" y="241" text-anchor="middle">Rust</text><rect class="tag" x="88" y="226" width="66" height="22" rx="4"/><text x="121.0" y="241" text-anchor="middle">Tauri 2</text><rect class="tag" x="160" y="226" width="138" height="22" rx="4"/><text x="229.0" y="241" text-anchor="middle">XChaCha20-Poly1305</text><rect class="tag" x="304" y="226" width="72" height="22" rx="4"/><text x="340.0" y="241" text-anchor="middle">Argon2id</text></g>
+    <rect x="36" y="258" width="164" height="30" rx="15" fill="#20c497"/>
+    <text x="118.0" y="278" text-anchor="middle" class="sans" font-size="12" font-weight="700" fill="#06261d">Projeyi incele →</text>
+    <text x="212" y="278" class="sans" font-size="10.5" fill="#6c7a85">Linux · Windows · kurulumsuz · internet yok</text>
+    <g transform="rotate(2 622 152)">
+      <rect x="474" y="42" width="304" height="234" rx="7" fill="#000" opacity=".32"/>
+      <rect x="468" y="34" width="304" height="234" rx="7" fill="#141a21" stroke="#2a3540"/>
+      <text x="488" y="56" class="mono" font-size="8.5" fill="#5fb89a" letter-spacing=".8">KASAYA YAZILIRKEN</text>
+      <text x="752" y="56" text-anchor="end" class="mono" font-size="8.5" fill="#56656f">XChaCha20-Poly1305</text>
+      <line x1="488" y1="64" x2="752" y2="64" stroke="#222c35"/>
+      <rect x="488" y="88" width="104" height="22" rx="4" fill="#1b232c" stroke="#2c3a46"/><text x="498" y="103" class="mono" font-size="8.5" fill="#c9d4db">kimlik.pdf</text><rect x="488" y="118" width="104" height="22" rx="4" fill="#1b232c" stroke="#2c3a46"/><text x="498" y="133" class="mono" font-size="8.5" fill="#c9d4db">sozlesme.docx</text><rect x="488" y="148" width="104" height="22" rx="4" fill="#1b232c" stroke="#2c3a46"/><text x="498" y="163" class="mono" font-size="8.5" fill="#c9d4db">notlar.txt</text>
+      <path class="akis" d="M598 130 L632 130" stroke="#20c497" stroke-width="2" stroke-dasharray="6 6"/>
+      <path d="M628 125 l6 5 l-6 5" fill="none" stroke="#20c497" stroke-width="2"/>
+      <rect x="636" y="80" width="118" height="118" rx="6" fill="#0f141a" stroke="#222c35"/>
+      <rect class="hucre" style="animation-delay:-1.04s" x="640" y="84" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.48s" x="659" y="84" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-2.08s" x="678" y="84" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.23s" x="697" y="84" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-1.71s" x="716" y="84" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-1.17s" x="735" y="84" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.19s" x="640" y="103" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-1.62s" x="659" y="103" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.12s" x="678" y="103" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-1.39s" x="697" y="103" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.22s" x="716" y="103" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.29s" x="735" y="103" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-1.36s" x="640" y="122" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-2.65s" x="659" y="122" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.40s" x="678" y="122" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.71s" x="697" y="122" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-2.01s" x="716" y="122" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-3.03s" x="735" y="122" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-1.85s" x="640" y="141" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-1.27s" x="659" y="141" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-3.12s" x="678" y="141" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.15s" x="697" y="141" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-2.75s" x="716" y="141" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.93s" x="735" y="141" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.46s" x="640" y="160" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.38s" x="659" y="160" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.99s" x="678" y="160" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-2.61s" x="697" y="160" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.58s" x="716" y="160" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-1.86s" x="735" y="160" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-2.04s" x="640" y="179" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-1.19s" x="659" y="179" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-1.75s" x="678" y="179" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.20s" x="697" y="179" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.19s" x="716" y="179" width="15" height="15" rx="3" fill="#20c497"/><rect class="hucre" style="animation-delay:-0.66s" x="735" y="179" width="15" height="15" rx="3" fill="#20c497"/>
+      <text x="488" y="222" class="mono" font-size="7.5" fill="#56656f">USB'de kalan: yalnız şifreli parçalar</text>
+<g transform="rotate(-8 716 238)">
+        <circle cx="716" cy="238" r="38" fill="#20c497" opacity=".14"/>
+        <circle cx="716" cy="238" r="34" fill="#20c497"/>
+        <circle cx="716" cy="238" r="27" fill="none" stroke="#063d2e" stroke-width="1.2" stroke-dasharray="2 2.5"/>
+        <text x="716" y="233" text-anchor="middle" class="sans" font-size="7.5" font-weight="800" letter-spacing="1.2" fill="#fff">ŞİFRESİZ</text>
+        <text x="716" y="245" text-anchor="middle" class="sans" font-size="7.5" font-weight="800" letter-spacing="1.2" fill="#fff">AÇILMAZ</text>
+        <text x="716" y="255" text-anchor="middle" class="mono" font-size="5.6" fill="#063d2e">ÇEVRİMDIŞI</text>
+      </g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="879" height="299" rx="16" fill="none" stroke="#222c35"/>
+</svg>
